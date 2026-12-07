@@ -38,7 +38,8 @@ Gestion-Etudiants/
 ├── views/
 │   └── EtudiantView.php
 │
-├── index.php
+├── Guide_revision_PHP_MVC_Amr.docx
+├── README.md
 ├── gestion_etudiants.sql
 └── README.md
 ```
