@@ -68,7 +68,7 @@ Le fichier `gestion_etudiants.sql` permet de créer la base de données et la ta
 7. Ouvrir le navigateur à l'adresse :
 
 ```text
-[http://localhost/MiniProjet-MVC_GestionEtudiant/](http://localhost/amrjd279/MiniProjet-MVC_GestionEtudiant/)
+http://localhost/amrjd279/MiniProjet-MVC_GestionEtudiant/
 ```
 
 ## 🚀 Objectifs pédagogiques
